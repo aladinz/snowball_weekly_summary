@@ -1,6 +1,143 @@
 {
   "reports": [
     {
+      "id": "2026-12-05",
+      "week_label": "Nov 30 - Dec 05",
+      "week_ending": "Nov 30 - Dec 05",
+      "created_at": "2026-12-05",
+      "markets": [
+        { "name": "S&P 500", "ticker": "SPX", "change": -0.01, "direction": "down" },
+        { "name": "NASDAQ Composite", "ticker": "COMP", "change": 0.24, "direction": "up" },
+        { "name": "Dow Jones Industrial Average", "ticker": "DJIA", "change": -0.03, "direction": "down" },
+        { "name": "Bitcoin", "ticker": "BTC", "change": -25.71, "direction": "down" }
+      ],
+      "portfolios": [
+        {
+          "name": "Rollover IRA",
+          "value": 252823.69,
+          "pnl_amount": 994.36,
+          "pnl_percent": 0.39,
+          "pnl_direction": "up",
+          "dividends_received": 147.25,
+          "dividends_next_week": null,
+          "top_gainers": [
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": 560.55, "change_percent": 1.27 },
+            { "ticker": "XLV", "name": "Health Care Select Sector SPDR Fund", "change_amount": 287.92, "change_percent": 0.64 },
+            { "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "change_amount": 151.10, "change_percent": 0.14 }
+          ],
+          "top_losers": [
+            { "ticker": "BNDW", "name": "Vanguard Total World Bond ETF", "change_amount": -152.46, "change_percent": -0.33 }
+          ]
+        },
+        {
+          "name": "Roth IRA",
+          "value": 258070.18,
+          "pnl_amount": 1326.87,
+          "pnl_percent": 0.52,
+          "pnl_direction": "up",
+          "dividends_received": 54.57,
+          "dividends_next_week": null,
+          "top_gainers": [
+            { "ticker": "VRT", "name": "Vertiv Holdings Co", "change_amount": 347.14, "change_percent": 7.18 },
+            { "ticker": "GLDM", "name": "SPDR Gold MiniShares", "change_amount": 298.10, "change_percent": 3.76 },
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": 263.76, "change_percent": 0.73 },
+            { "ticker": "XLV", "name": "Health Care Select Sector SPDR Fund", "change_amount": 215.94, "change_percent": 0.64 },
+            { "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "change_amount": 84.66, "change_percent": 0.23 }
+          ],
+          "top_losers": []
+        },
+        {
+          "name": "Investment",
+          "value": 174121.11,
+          "pnl_amount": 179.51,
+          "pnl_percent": 0.1,
+          "pnl_direction": "up",
+          "dividends_received": 71.99,
+          "dividends_next_week": null,
+          "top_gainers": [
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": 189.88, "change_percent": 1.27 },
+            { "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "change_amount": 64.00, "change_percent": 0.14 },
+            { "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "change_amount": 20.68, "change_percent": 0.11 }
+          ],
+          "top_losers": [
+            { "ticker": "SGOV", "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF", "change_amount": -167.04, "change_percent": -0.24 }
+          ]
+        },
+        {
+          "name": "Traditional IRA",
+          "value": 667265.66,
+          "pnl_amount": 2725.89,
+          "pnl_percent": 0.41,
+          "pnl_direction": "up",
+          "dividends_received": 860.56,
+          "dividends_next_week": null,
+          "top_gainers": [
+            { "ticker": "GLDM", "name": "SPDR Gold MiniShares", "change_amount": 2506.75, "change_percent": 3.76 },
+            { "ticker": "USMV", "name": "iShares MSCI USA Min Vol Factor ETF", "change_amount": 577.61, "change_percent": 0.87 },
+            { "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "change_amount": 121.20, "change_percent": 0.11 }
+          ],
+          "top_losers": [
+            { "ticker": "VGSH", "name": "Vanguard Short-Term Treasury Index Fund ETF Shares", "change_amount": -934.00, "change_percent": -0.43 },
+            { "ticker": "VTIP", "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares", "change_amount": -227.76, "change_percent": -0.25 },
+            { "ticker": "SGOV", "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF", "change_amount": -178.47, "change_percent": -0.24 }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "display_date": "Dec 01",
+          "ticker": "SPAXX",
+          "name": "Fidelity® Government Money Market Fund",
+          "event_type": "Dividend",
+          "amount_per_share": 0.00295,
+          "details": "Declared monthly div"
+        },
+        {
+          "display_date": "Dec 01",
+          "ticker": "SPAXX",
+          "name": "Fidelity® Government Money Market Fund",
+          "event_type": "Dividend",
+          "amount_per_share": 0.00295,
+          "details": "Paid monthly divs"
+        },
+        {
+          "display_date": "Dec 03",
+          "ticker": "BNDW",
+          "name": "Vanguard Total World Bond ETF",
+          "event_type": "Dividend",
+          "amount_per_share": 0.2038,
+          "details": "Paid monthly divs"
+        },
+        {
+          "display_date": "Dec 03",
+          "ticker": "VGSH",
+          "name": "Vanguard Short-Term Treasury Index Fund ETF Shares",
+          "event_type": "Dividend",
+          "amount_per_share": 0.1883,
+          "details": "Paid monthly divs"
+        },
+        {
+          "display_date": "Dec 04",
+          "ticker": "SGOV",
+          "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF",
+          "event_type": "Dividend",
+          "amount_per_share": 0.32312,
+          "details": "Paid monthly divs"
+        },
+        {
+          "display_date": "Dec 01",
+          "ticker": "VRT",
+          "name": "Vertiv Holdings Co",
+          "event_type": "Why is it moving",
+          "amount_per_share": 0,
+          "change_percent": 7.94,
+          "details": "Shares of electrical equipment companies are trading higher amid renewed strength in the AI-related trade, as power producers across the infrastructure pipeline may boost orders for grid and capacity products. PJM Interconnection's upcoming power capacity auction could drive up electricity costs for consumers amid surging data center demand."
+        }
+      ],
+      "upcoming_dividends": null,
+      "upcoming_events": null
+    },
+    {
       "id": "2026-11-28",
       "week_label": "Nov 23 - Nov 28",
       "week_ending": "Nov 23 - Nov 28",
