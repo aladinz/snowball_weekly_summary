@@ -1,6 +1,108 @@
 {
   "reports": [
     {
+      "id": "2026-12-12",
+      "week_label": "Dec 07 - Dec 12",
+      "week_ending": "Dec 07 - Dec 12",
+      "created_at": "2026-12-12",
+      "markets": [
+        { "name": "S&P 500", "ticker": "SPX", "change": -3.16, "direction": "down" },
+        { "name": "NASDAQ Composite", "ticker": "COMP", "change": -2.48, "direction": "down" },
+        { "name": "Dow Jones Industrial Average", "ticker": "DJIA", "change": -3.48, "direction": "down" },
+        { "name": "Bitcoin", "ticker": "BTC", "change": 2.62, "direction": "up" }
+      ],
+      "portfolios": [
+        {
+          "name": "Rollover IRA",
+          "value": 246935.96,
+          "pnl_amount": -5887.73,
+          "pnl_percent": -2.33,
+          "pnl_direction": "down",
+          "dividends_received": null,
+          "dividends_next_week": null,
+          "top_gainers": [
+            { "ticker": "BNDW", "name": "Vanguard Total World Bond ETF", "change_amount": 297.99, "change_percent": 0.64 }
+          ],
+          "top_losers": [
+            { "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "change_amount": -3481.39, "change_percent": -3.2 },
+            { "ticker": "XLV", "name": "Health Care Select Sector SPDR Fund", "change_amount": -1444.48, "change_percent": -3.19 },
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": -1259.85, "change_percent": -2.82 }
+          ]
+        },
+        {
+          "name": "Roth IRA",
+          "value": 232613.07,
+          "pnl_amount": -8981.61,
+          "pnl_percent": -3.72,
+          "pnl_direction": "down",
+          "dividends_received": null,
+          "dividends_next_week": 1275.93,
+          "top_gainers": [],
+          "top_losers": [
+            { "ticker": "VRT", "name": "Vertiv Holdings Co", "change_amount": -520.85, "change_percent": -10.05 },
+            { "ticker": "FZROX", "name": "Fidelity ZERO Total Market Index Fund", "change_amount": -5472.89, "change_percent": -4.08 },
+            { "ticker": "XLV", "name": "Health Care Select Sector SPDR Fund", "change_amount": -781.44, "change_percent": -3.19 },
+            { "ticker": "SMH", "name": "VanEck Vectors Semiconductor ETF", "change_amount": -731.17, "change_percent": -3.12 },
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": -1393.08, "change_percent": -2.57 }
+          ]
+        },
+        {
+          "name": "Investment",
+          "value": 169854.18,
+          "pnl_amount": -4369.01,
+          "pnl_percent": -2.51,
+          "pnl_direction": "down",
+          "dividends_received": null,
+          "dividends_next_week": 135.70,
+          "top_gainers": [
+            { "ticker": "SGOV", "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF", "change_amount": 27.68, "change_percent": 0.08 }
+          ],
+          "top_losers": [
+            { "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "change_amount": -819.65, "change_percent": -4.73 },
+            { "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "change_amount": -2599.19, "change_percent": -2.98 },
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": -982.27, "change_percent": -2.82 }
+          ]
+        },
+        {
+          "name": "Traditional IRA",
+          "value": 659693.13,
+          "pnl_amount": -7812.80,
+          "pnl_percent": -1.17,
+          "pnl_direction": "down",
+          "dividends_received": null,
+          "dividends_next_week": 1101.55,
+          "top_gainers": [
+            { "ticker": "VTIP", "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares", "change_amount": 170.82, "change_percent": 0.19 },
+            { "ticker": "VGSH", "name": "Vanguard Short-Term Treasury Index Fund ETF Shares", "change_amount": 373.60, "change_percent": 0.17 },
+            { "ticker": "SGOV", "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF", "change_amount": 59.49, "change_percent": 0.08 }
+          ],
+          "top_losers": [
+            { "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "change_amount": -5120.70, "change_percent": -4.73 },
+            { "ticker": "USMV", "name": "iShares MSCI USA Min Vol Factor ETF", "change_amount": -2102.76, "change_percent": -3.13 },
+            { "ticker": "GLDM", "name": "SPDR Gold MiniShares", "change_amount": -1193.25, "change_percent": -1.72 }
+          ]
+        }
+      ],
+      "events": [
+        {
+          "display_date": "Dec 07",
+          "ticker": "VRT",
+          "name": "Vertiv Holdings Co",
+          "event_type": "Why is it moving",
+          "amount_per_share": 0,
+          "change_percent": -8.76,
+          "details": "Shares of data center infrastructure-related companies are trading lower amid broader weakness across technology stocks, as investors reassess elevated AI valuations and concerns surrounding the pace of AI monetization. Anthropic CEO Dario Amodei’s renewed call for a global slowdown in AI development is adding to concerns over future data center demand, while expectations of a more hawkish Federal Reserve stance at its upcoming meeting are adding to sector pressure."
+        }
+      ],
+      "upcoming_dividends": [
+        { "date": "2026-12-14", "display_date": "Dec 14", "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "event_type": "Payment date", "frequency": "quarterly", "amount_per_share": 0.2798 },
+        { "date": "2026-12-15", "display_date": "Dec 15", "ticker": "FZROX", "name": "Fidelity ZERO Total Market Index Fund", "event_type": "Payment date", "frequency": "annual", "amount_per_share": 0.242 },
+        { "date": "2026-12-17", "display_date": "Dec 17", "ticker": "VRT", "name": "Vertiv Holdings Co", "event_type": "Payment date", "frequency": "quarterly", "amount_per_share": 0.10 },
+        { "date": "2026-12-19", "display_date": "Dec 19", "ticker": "USMV", "name": "iShares MSCI USA Min Vol Factor ETF", "event_type": "Payment date", "frequency": "quarterly", "amount_per_share": 0.391 }
+      ],
+      "upcoming_events": []
+    },
+    {
       "id": "2026-12-05",
       "week_label": "Nov 30 - Dec 05",
       "week_ending": "Nov 30 - Dec 05",
