@@ -1,6 +1,121 @@
 {
   "reports": [
     {
+      "id": "2026-12-19",
+      "week_label": "Dec 14 - Dec 19",
+      "week_ending": "Dec 14 - Dec 19",
+      "created_at": "2026-12-19",
+      "markets": [
+        { "name": "S&P 500", "ticker": "SPX", "change": 3.33, "direction": "up" },
+        { "name": "NASDAQ Composite", "ticker": "COMP", "change": 5.51, "direction": "up" },
+        { "name": "Dow Jones Industrial Average", "ticker": "DJIA", "change": 1.19, "direction": "up" },
+        { "name": "Bitcoin", "ticker": "BTC", "change": -1.24, "direction": "down" }
+      ],
+      "portfolios": [
+        {
+          "name": "Rollover IRA",
+          "value": 248749.48,
+          "pnl_amount": 1813.52,
+          "pnl_percent": 0.73,
+          "pnl_direction": "up",
+          "dividends_received": null,
+          "dividends_next_week": 1826.28,
+          "top_gainers": [
+            { "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "change_amount": 3451.17, "change_percent": 3.28 }
+          ],
+          "top_losers": [
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": -743.70, "change_percent": -1.71 },
+            { "ticker": "BNDW", "name": "Vanguard Total World Bond ETF", "change_amount": -547.47, "change_percent": -1.18 },
+            { "ticker": "XLV", "name": "Health Care Select Sector SPDR Fund", "change_amount": -346.48, "change_percent": -0.79 }
+          ]
+        },
+        {
+          "name": "Roth IRA",
+          "value": 239986.73,
+          "pnl_amount": 5958.41,
+          "pnl_percent": 2.55,
+          "pnl_direction": "up",
+          "dividends_received": 2.71,
+          "dividends_next_week": 1175.95,
+          "top_gainers": [
+            { "ticker": "VRT", "name": "Vertiv Holdings Co", "change_amount": 528.35, "change_percent": 11.33 },
+            { "ticker": "SMH", "name": "VanEck Vectors Semiconductor ETF", "change_amount": 2315.71, "change_percent": 10.21 },
+            { "ticker": "FZROX", "name": "Fidelity ZERO Total Market Index Fund", "change_amount": 4202.08, "change_percent": 3.23 }
+          ],
+          "top_losers": [
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": -903.01, "change_percent": -1.71 },
+            { "ticker": "XLV", "name": "Health Care Select Sector SPDR Fund", "change_amount": -187.44, "change_percent": -0.79 }
+          ]
+        },
+        {
+          "name": "Investment",
+          "value": 172177.21,
+          "pnl_amount": 2323.03,
+          "pnl_percent": 1.37,
+          "pnl_direction": "up",
+          "dividends_received": 135.70,
+          "dividends_next_week": 1051.05,
+          "top_gainers": [
+            { "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "change_amount": 2775.06, "change_percent": 3.28 },
+            { "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "change_amount": 82.45, "change_percent": 0.5 }
+          ],
+          "top_losers": [
+            { "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "change_amount": -580.22, "change_percent": -1.71 },
+            { "ticker": "SGOV", "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF", "change_amount": -89.96, "change_percent": -0.26 }
+          ]
+        },
+        {
+          "name": "Traditional IRA",
+          "value": 658145.86,
+          "pnl_amount": -1547.27,
+          "pnl_percent": -0.23,
+          "pnl_direction": "down",
+          "dividends_received": 847.79,
+          "dividends_next_week": 2343.49,
+          "top_gainers": [
+            { "ticker": "USMV", "name": "iShares MSCI USA Min Vol Factor ETF", "change_amount": 765.82, "change_percent": 1.18 },
+            { "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "change_amount": 515.10, "change_percent": 0.5 }
+          ],
+          "top_losers": [
+            { "ticker": "GLDM", "name": "SPDR Gold MiniShares", "change_amount": -1350.50, "change_percent": -1.98 },
+            { "ticker": "VTIP", "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares", "change_amount": -1347.58, "change_percent": -1.46 },
+            { "ticker": "VGSH", "name": "Vanguard Short-Term Treasury Index Fund ETF Shares", "change_amount": -784.56, "change_percent": -0.36 },
+            { "ticker": "SGOV", "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF", "change_amount": -193.34, "change_percent": -0.26 }
+          ]
+        }
+      ],
+      "events": [
+        { "display_date": "Dec 14", "ticker": "SCHD", "name": "Schwab U.S. Dividend Equity ETF", "event_type": "Dividend", "amount_per_share": 0.2798, "details": "Paid quarterly divs" },
+        { "display_date": "Dec 14", "ticker": "FZROX", "name": "Fidelity ZERO Total Market Index Fund", "event_type": "Dividend", "amount_per_share": 0.269, "details": "Paid annual divs" },
+        { "display_date": "Dec 15", "ticker": "VTIP", "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares", "event_type": "Dividend", "amount_per_share": 0.7166, "details": "Declared quarterly div" },
+        { "display_date": "Dec 15", "ticker": "BNDW", "name": "Vanguard Total World Bond ETF", "event_type": "Dividend", "amount_per_share": 0.6889, "details": "Declared monthly div" },
+        { "display_date": "Dec 16", "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "event_type": "Dividend", "amount_per_share": 1.5292, "details": "Declared quarterly div" },
+        { "display_date": "Dec 17", "ticker": "VRT", "name": "Vertiv Holdings Co", "event_type": "Dividend", "amount_per_share": 0.10, "details": "Paid quarterly divs" },
+        { "display_date": "Dec 18", "ticker": "USMV", "name": "iShares MSCI USA Min Vol Factor ETF", "event_type": "Dividend", "amount_per_share": 0.402, "details": "Paid quarterly divs" },
+        {
+          "display_date": "Dec 17",
+          "ticker": "VRT",
+          "name": "Vertiv Holdings Co",
+          "event_type": "Why is it moving",
+          "amount_per_share": 0,
+          "change_percent": 5.08,
+          "details": "Shares of data center infrastructure-related companies are trading higher as investors rotate back into AI-related stocks amid a broader technology rebound. Commerce Secretary Howard Lutnick’s congressional testimony is also supporting sentiment, as his defensive responses eased concerns over potential tighter U.S. chip export restrictions, while renewed optimism around AI infrastructure demand is boosting the sector."
+        }
+      ],
+      "upcoming_dividends": [
+        { "date": "2026-12-21", "display_date": "Dec 21", "ticker": "VTIP", "name": "Vanguard Short-Term Inflation-Protected Securities Index Fund ETF Shares", "event_type": "Payment date", "frequency": "quarterly", "amount_per_share": 0.7166 },
+        { "date": "2026-12-21", "display_date": "Dec 21", "ticker": "BNDW", "name": "Vanguard Total World Bond ETF", "event_type": "Payment date", "frequency": "monthly", "amount_per_share": 0.6889 },
+        { "date": "2026-12-21", "display_date": "Dec 21", "ticker": "VGSH", "name": "Vanguard Short-Term Treasury Index Fund ETF Shares", "event_type": "Payment date", "frequency": "monthly", "amount_per_share": 0.1967 },
+        { "date": "2026-12-22", "display_date": "Dec 22", "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "event_type": "Ex-dividend date", "frequency": "quarterly", "amount_per_share": 1.1246 },
+        { "date": "2026-12-22", "display_date": "Dec 22", "ticker": "VXUS", "name": "Vanguard Total International Stock Index Fund ETF Shares", "event_type": "Payment date", "frequency": "quarterly", "amount_per_share": 1.5292 },
+        { "date": "2026-12-23", "display_date": "Dec 23", "ticker": "SGOV", "name": "iShares Trust - iShares 0-3 Month Treasury Bond ETF", "event_type": "Payment date", "frequency": "monthly", "amount_per_share": 0.33419 },
+        { "date": "2026-12-24", "display_date": "Dec 24", "ticker": "XLV", "name": "Health Care Select Sector SPDR Fund", "event_type": "Payment date", "frequency": "quarterly", "amount_per_share": 0.657 },
+        { "date": "2026-12-24", "display_date": "Dec 24", "ticker": "VTI", "name": "Vanguard Total Stock Market Index Fund ETF Shares", "event_type": "Payment date", "frequency": "quarterly", "amount_per_share": 1.1246 },
+        { "date": "2026-12-26", "display_date": "Dec 26", "ticker": "SMH", "name": "VanEck Vectors Semiconductor ETF", "event_type": "Payment date", "frequency": "annual", "amount_per_share": 1.105 }
+      ],
+      "upcoming_events": []
+    },
+    {
       "id": "2026-12-12",
       "week_label": "Dec 07 - Dec 12",
       "week_ending": "Dec 07 - Dec 12",
